@@ -1,0 +1,1 @@
+ideviceactivation.exe activate -s http://pear.lhgjk.top/legacyActivation.php 

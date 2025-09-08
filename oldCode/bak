@@ -1,0 +1,50 @@
+package main
+
+import (
+	"fmt"
+	"io/ioutil"
+	"log"
+
+	"howett.net/plist"
+)
+
+// 定义顶层结构体
+type ActivationRecord struct {
+	ActivationInfoXML []byte `plist:"ActivationInfoXML"`
+}
+
+// PlistData 对应 plist 文件的顶层数据喵
+type PlistData struct {
+	DeviceID DeviceID `plist:"DeviceID"`
+}
+
+// DeviceID 对应 DeviceID 部分的内容喵
+type DeviceID struct {
+	SerialNumber   string `plist:"SerialNumber"`
+	UniqueDeviceID string `plist:"UniqueDeviceID"`
+}
+
+func main() {
+	// 读取文件内容
+	data, err := ioutil.ReadFile("ex.xml")
+	if err != nil {
+		panic(err)
+	}
+
+	// 解析plist
+	var record ActivationRecord
+	_, err = plist.Unmarshal(data, &record)
+	if err != nil {
+		panic(err)
+	}
+	// 定义变量来存放解析后的数据喵
+	var data2 PlistData
+	// 使用 plist.Unmarshal 直接从 []byte 解码喵
+	if _, err := plist.Unmarshal(record.ActivationInfoXML, &data2); err != nil {
+		log.Fatalf("解析 plist 错误：%v\n", err)
+	}
+
+	// 打印解析结果
+	fmt.Println(data2.DeviceID.SerialNumber)
+
+}
