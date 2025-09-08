@@ -236,7 +236,7 @@ func CheckXLHDataLength(xlh string) (bool, error) {
 	}
 
 	// 检查数据长度是否大于3000
-	return len(upload.Data) > 3000, nil
+	return len(upload.Data) > 1500, nil
 }
 
 // GetTotalUploadsCount 获取uploads表的总条数
