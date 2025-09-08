@@ -1,0 +1,48 @@
+[myApp] 2025-09-08 17:29:00	[34mINFO[0m	phoTest1/main.go:24	pass:	{"pass": "$2a$10$5VuOp1uvDPVeLBNVLkIviuVuPQTFnsO9bH/U/FFqoUNtDpAiIbd.G"}
+[myApp] 2025-09-08 17:29:25	[34mINFO[0m	phoTest1/main.go:24	pass:	{"pass": "$2a$10$JX/s7EeUqY/1E2oIamMxkeK6E4TagMsZ1SjOGWHPMBswS5GDV/OcG"}
+[myApp] 2025-09-08 21:31:13	[34mINFO[0m	phoTest1/main.go:24	pass:	{"pass": "$2a$10$dECH87LfKheohYUZY/67o.nlI33lMuMIXt10Aou0yzgx0RZP.1PX6"}
+[myApp] 2025-09-08 21:31:33	[34mINFO[0m	phoTest1/main.go:24	pass:	{"pass": "$2a$10$uars6Nb6O2r.489aDetlM.dnZ4n2EXpekTu91KKAmr5ywZe8Qh5lC"}
+[myApp] 2025-09-08 22:03:17	[34mINFO[0m	gins/down.go:130	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:03:17	[34mINFO[0m	gins/down.go:133	----------------
+[myApp] 2025-09-08 22:03:17	[34mINFO[0m	gins/down.go:140	----------------
+[myApp] 2025-09-08 22:07:49	[34mINFO[0m	gins/down.go:130	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:07:49	[34mINFO[0m	gins/down.go:133	----------------
+[myApp] 2025-09-08 22:07:49	[34mINFO[0m	gins/down.go:140	----------------
+[myApp] 2025-09-08 22:08:03	[34mINFO[0m	gins/down.go:130	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:08:03	[34mINFO[0m	gins/down.go:133	----------------
+[myApp] 2025-09-08 22:08:03	[34mINFO[0m	gins/down.go:140	----------------
+[myApp] 2025-09-08 22:11:52	[34mINFO[0m	phoTest1/main.go:24	pass:	{"pass": "$2a$10$F4ir8E2gv5KFRpAoBfDaqufDqUOPaSMgllzQqXPsGrVQhusVzizOa"}
+[myApp] 2025-09-08 22:13:25	[34mINFO[0m	gins/down.go:129	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:13:25	[34mINFO[0m	gins/down.go:132	----------------
+[myApp] 2025-09-08 22:13:25	[34mINFO[0m	gins/down.go:139	----------------
+[myApp] 2025-09-08 22:13:25	[34mINFO[0m	gins/down.go:53	解析 plist 数据：	{"data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r\n<!DOCTYPE plist PUBLIC \"-//Apple Computer//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\r\n<plist version=\"1.0\">\r\n<dict>\r\n\t<key>AccountToken</key>\r\n\t<data>\r\n\tPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9\r\n\tInllcyI/Pgo8IURPQ1RZUEUgcGxpc3QgUFVCTElDICItLy9BcHBsZSBDb21wdXRl\r\n\tci8vRFREIFBMSVNUIDEuMC8vRU4iICJodHRwOi8vd3d3LmFwcGxlLmNvbS9EVERz\r\n\tL1Byb3BlcnR5TGlzdC0xLjAuZHRkIj4KPHBsaXN0IHZlcnNpb249IjEuMCI+Cjxk\r\n\taWN0PgoJPGtleT5GYWN0b3J5QWN0aXZhdGlvbjwva2V5PgoJPHRydWUvPgoJPGtl\r\n\teT5VbmlxdWVEZXZpY2VJRDwva2V5PgoJPHN0cmluZz4wMDAwODAzMC0wMDExNTA5\r\n\tQzIxNTI4MDJFPC9zdHJpbmc+CTxrZXk+U2VyaWFsTnVtYmVyPC9rZXk+Cgk8c3Ry\r\n\taW5nPkcwTlpRQVBKTjcyTjwvc3RyaW5nPgoJPGtleT5Nb2JpbGVFcXVpcG1lbnRJ\r\n\tZGVudGlmaWVyPC9rZXk+Cgk8c3RyaW5nPjM1Mzk4NjEwODk3MDk5PC9zdHJpbmc+\r\n\tCgk8a2V5PkludGVybmF0aW9uYWxNb2JpbGVFcXVpcG1lbnRJZGVudGl0eTI8L2tl\r\n\teT4KCTxzdHJpbmc+MzUzOTg2MTA5Mjc0MjAyPC9zdHJpbmc+Cgk8a2V5PkFjdGl2\r\n\tYXRpb25SYW5kb21uZXNzPC9rZXk+Cgk8c3RyaW5nPkNBRDlBNDMyLTlFRkYtNDU0\r\n\tRC04NkJFLTE5MUJDMTNCQjNERTwvc3RyaW5nPgoJPGtleT5JbnRlcm5hdGlvbmFs\r\n\tTW9iaWxlRXF1aXBtZW50SWRlbnRpdHk8L2tleT4KCTxzdHJpbmc+MzUzOTg2MTA4\r\n\tOTcwOTkwPC9zdHJpbmc+Cgk8a2V5PkFjdGl2YXRpb25UaWNrZXQ8L2tleT4KCTxz\r\n\tdHJpbmc+TUlJQmxBSUJBVEFLQmdncWhrak9QUVFEQXpHQm9wOC9EQ3JnWVZhRkRM\r\n\tUEpBQUFBQUo5QUJHZ0FBQUNmU3hRcjJCV2UvdHJ5bUhvZDd2UXZoNXZIbzNuWU5w\r\n\tK0hhd2MxT1lZUWlYQ1puNGR0QnpVNWhoQ0pjSm1maUFBSE5UbUdFSkowSUorWFBS\r\n\taElBRGtBTVFPQTd1N3U3dThvQUFBZE1SSnc3dTd1N3UrZmx6NEVBUUFBQUorWFB3\r\n\tUUJBQUFBbjVkQUJBRUFBQUNmbDBZRUJnQUFBSitYUndRQkFBQUFuNWRJQkFFQUFB\r\n\tQ2ZsMHdFQVFBQUFBUm1NR1FDTUh3WU0ycCtYM29aNTZ5VndOTVRGalh0czNHWkgr\r\n\tWFVueUl0eG42UWlmT3c5eEd4dERrbjdwY1BxOUNYSEVLVVpnSXdjZ3NCeGNiWXlL\r\n\tUDBaSnplTU5MWkswdWpPL0Vvb3lLeGt4WkpHMDdVd1JoTE13R0s0a3FMdk5ZOTRl\r\n\tRlRLZEFFbzNZd0VBWUhLb1pJemowQ0FRWUZLNEVFQUNJRFlnQUVXaUlMOWE1Vytm\r\n\tVnBsMTNJeWdIWERmU1A3aGpFOGVqcmNyY0xvVlB4Sk1iNktucjdKNHVxWXRmTXJ0\r\n\tcW1ULzZhWUd4d21UeHpSMDVTZnQ1dXh6QjN1cStWQ0ZzcmJKQmdReGJRWEpSQ3pv\r\n\tNE1JNzJsbnVlVk9wMEZ6RmgxSDI0UDwvc3RyaW5nPgo8L2RpY3Q+CjwvcGxpc3Q+\r\n\tCg==\r\n\t</data>\r\n\t<key>AccountTokenSignature</key>\r\n\t<data>\r\n\tAC+X9Cd1/sUFx+n5RAEhANLxpQoRsE2ZUgj5qmzBTGmgjItYxHVUqTzDW7z/DOyq\r\n\tETfCO4xNIXN27qEme/XFiRTDdXkGiNLV2tE1ToSySkipcGoXMmX0G6wtcLv2nYvn\r\n\t+CvBN4CDH8YDJoqU+eF2hXVcDHim1Q0sNtG7hzKGN7c=\r\n\t</data>\r\n\t<key>DeviceCertificate</key>\r\n\t<data>\r\n\tLS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUNaRENDQWMyZ0F3SUJBZ0lF\r\n\tWjY0b3BEQU5CZ2txaGtpRzl3MEJBUVVGQURCcE1Rc3dDUVlEVlFRR0V3SlYKVXpF\r\n\tTE1Ba0dBMVVFQ0JNQ1EwRXhFakFRQmdOVkJBY1RDVU4xY0dWeWRHbHViekVUTUJF\r\n\tR0ExVUVDaE1LUVhCdwpiR1VnU1c1akxqRU1NQW9HQTFVRUN4TURSVlJUTVJZd0ZB\r\n\tWURWUVFERXcxU1lYQjBiM0lnUkdWMmFXTmxNQjRYCkRUSTFNREl4TXpFM01UVXhO\r\n\tbG9YRFRNMU1ESXhNekUzTVRVeE5sb3dnWU14TFRBckJnTlZCQU1USkRJNE16TTQK\r\n\tT0RrMExVVTJSRUl0TkROQk5TMDVRalpFTFVNd1FUaENSamN6UlRFMVJURUxNQWtH\r\n\tQTFVRUJoTUNWVk14Q3pBSgpCZ05WQkFnVEFrTkJNUkl3RUFZRFZRUUhFd2xEZFhC\r\n\tbGNuUnBibTh4RXpBUkJnTlZCQW9UQ2tGd2NHeGxJRWx1Cll5NHhEekFOQmdOVkJB\r\n\tc1RCbWxRYUc5dVpUQ0JuekFOQmdrcWhraUc5dzBCQVFFRkFBT0JqUUF3Z1lrQ2dZ\r\n\tRUEKcmZBSm1Wd2IyNkUwNU9rZzYwR3pRbjRJNWtpSE9NSUtUTVZ1WkhrcGJpSVpS\r\n\td0NtZnJMdzhjTkdhSlJzNCs2aQpYcks0QmE2VjhLbzJEeGFOamxOSTVCUUMyb2JI\r\n\tRm1XckI1TkVNaTFZM2hEVlhSenpOdGE4TkhGQXpmZk1YYUZRCi8ya3N3clZGVmdh\r\n\tdmIzT3lzbVorUEg1aXE3WXlRNE5NYkRLSzJBSDlwTzhDQXdFQUFUQU5CZ2txaGtp\r\n\tRzl3MEIKQVFVRkFBT0JnUUJ5TjkzRVpQWFIyckhQOWdUNTF2bHpta2JlbFU3Qzdq\r\n\tL0dOTTg5My9uNEJEdnkxZ0hWWnlqUwp3bnpmdE1kR2RsOFIyZEpDSThhVUNmcVR3\r\n\tSy9wNzNpQkRZdTBac29wMjN0ZG1INkREMmNtby9YUjc5ZVU5Lzh3CklES05SSUlh\r\n\tSHhoUGc2MXBCc1hPUnFpa3NCNnZ0SHpFbHVPeGY0ckphRWpxbGJpUE1UMFYzUT09\r\n\tCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K\r\n\t</data>\r\n</dict>\r\n</plist>\r\n"}
+[myApp] 2025-09-08 22:15:07	[34mINFO[0m	gins/down.go:129	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:15:07	[34mINFO[0m	gins/down.go:132	----------------
+[myApp] 2025-09-08 22:15:07	[34mINFO[0m	gins/down.go:139	----------------
+[myApp] 2025-09-08 22:15:37	[34mINFO[0m	gins/down.go:129	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:15:37	[34mINFO[0m	gins/down.go:132	----------------
+[myApp] 2025-09-08 22:15:37	[34mINFO[0m	gins/down.go:139	----------------
+[myApp] 2025-09-08 22:18:19	[34mINFO[0m	phoTest1/main.go:24	pass:	{"pass": "$2a$10$zQTatFFw06xrd7FvjBhga.3tyoX7a5a4ULO8xIV4YuSMOEeLHSgcO"}
+[myApp] 2025-09-08 22:18:30	[34mINFO[0m	gins/down.go:99	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:18:30	[34mINFO[0m	gins/down.go:102	----------------
+[myApp] 2025-09-08 22:18:30	[34mINFO[0m	gins/down.go:109	----------------
+[myApp] 2025-09-08 22:18:39	[34mINFO[0m	gins/down.go:99	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:18:39	[34mINFO[0m	gins/down.go:102	----------------
+[myApp] 2025-09-08 22:18:39	[34mINFO[0m	gins/down.go:109	----------------
+[myApp] 2025-09-08 22:19:45	[34mINFO[0m	phoTest1/main.go:24	pass:	{"pass": "$2a$10$IqOd2m/w5kRMbu3KD.r.QO9CZX9B/MN0SkQnNcFvwLpTFkJXvzFjS"}
+[myApp] 2025-09-08 22:21:08	[34mINFO[0m	gins/down.go:99	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:21:08	[34mINFO[0m	gins/down.go:102	----------------
+[myApp] 2025-09-08 22:21:08	[34mINFO[0m	gins/down.go:109	----------------
+[myApp] 2025-09-08 22:21:46	[34mINFO[0m	phoTest1/main.go:24	pass:	{"pass": "$2a$10$MlL1SMnPjh4s4YwqfIk0RuQ2TburIXv4mAF1CVJ5EYtqV54DzRpGy"}
+[myApp] 2025-09-08 22:21:55	[34mINFO[0m	gins/down.go:99	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:21:55	[34mINFO[0m	gins/down.go:102	----------------
+[myApp] 2025-09-08 22:21:55	[34mINFO[0m	gins/down.go:109	----------------
+[myApp] 2025-09-08 22:22:14	[34mINFO[0m	gins/down.go:99	解析结果：	{"serialNumber": "G0NZQAPJN72N"}
+[myApp] 2025-09-08 22:22:14	[34mINFO[0m	gins/down.go:102	----------------
+[myApp] 2025-09-08 22:22:14	[34mINFO[0m	gins/down.go:109	----------------
+[myApp] 2025-09-08 22:24:06	[34mINFO[0m	gins/down.go:99	解析结果：	{"serialNumber": "GXHLX022N72J"}
+[myApp] 2025-09-08 22:24:06	[34mINFO[0m	gins/down.go:102	----------------
+[myApp] 2025-09-08 22:24:06	[34mINFO[0m	gins/down.go:109	----------------
+[myApp] 2025-09-08 22:37:03	[34mINFO[0m	gins/down.go:99	解析结果：	{"serialNumber": "GXHLX022N72J"}
+[myApp] 2025-09-08 22:37:03	[34mINFO[0m	gins/down.go:102	----------------
+[myApp] 2025-09-08 22:37:03	[34mINFO[0m	gins/down.go:109	----------------

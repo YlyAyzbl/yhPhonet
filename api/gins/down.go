@@ -2,7 +2,6 @@ package gins
 
 import (
 	"b/api/sqlite"
-	"bytes"
 	"encoding/base64"
 	"fmt"
 	"net/http"
@@ -46,67 +45,8 @@ type NewPlistData struct {
 	FairPlayKeyData       []byte `plist:"FairPlayKeyData"`
 }
 
-func processData(serialNumber string) string {
-	d, _ := sqlite.GetUploadByXLH(serialNumber)
-	// 忽略fairplay
-	var data2 PlistData
-
-	if _, err := plist.Unmarshal([]byte(d.Data), &data2); err != nil {
-		zap.L().Error("解析 database plist 错误：", zap.Error(err))
-		return "database error"
-	}
-
-	/*	var devInfo DevInfo
-		var data3 NewPlistData
-			fmt.Println("----------------")
-			// 使用 plist.Unmarshal 直接从 []byte 解码喵 填充 data3
-			if _, err := plist.Unmarshal([]byte(d.Data), &data3); err != nil {
-				log.Fatalf("解析 database plist 错误：%v\n", err)
-			}
-			fplay, err := sqlite.GetFplayByXLH(serialNumber)
-			if err != nil || len(fplay) <= 50 {
-				if _, err := plist.Unmarshal(data3.AccountToken, &devInfo); err != nil {
-					fmt.Println("解析 AccountToken plist 错误：", err)
-					return ""
-				}
-				fairPlayKeyData, err := getFairPlayKeyData(devInfo.UniqueDeviceID)
-				if err != nil {
-					fmt.Println("获取 FairPlayKeyData 错误：", err)
-					return ""
-				}
-				err2 := sqlite.UpdateFplayByXLH(serialNumber, fairPlayKeyData)
-				if err2 != nil {
-					fmt.Println("错误:", err2)
-				}
-				fmt.Println("获取 FairPlayKeyData 成功")
-				data3.FairPlayKeyData = []byte(fairPlayKeyData)
-			}
-			if len(fplay) > 50 {
-				data3.FairPlayKeyData = []byte(fplay)
-			}	*/
-
-	// 创建一个 buffer 来存储编码后的数据
-	buf := &bytes.Buffer{}
-	// 创建一个 encoder，默认使用 XML 格式
-	encoder := plist.NewEncoder(buf)
-	// 编码数据
-	if err := encoder.Encode(data2); err != nil {
-		return ""
-	}
-
-	return buf.String()
-
-}
-
-
 func activateServer(c *gin.Context) {
-	/* 	body, err := ioutil.ReadAll(c.Request.Body)
-	   	if err != nil {
-	   		c.JSON(http.StatusBadRequest, gin.H{"error": "无法读取请求体喵"})
-	   		return
-	   	}
-	   	fmt.Println("请求体内容：", string(body))
-	*/
+
 	// 直接获取activation-info字段的内容
 	activationInfo := c.PostForm("activation-info")
 	// 解析plist
@@ -215,7 +155,7 @@ func downHandler(c *gin.Context) {
 			fmt.Println("未找到对应的plist文件")
 			return
 		}
-		plistData := processData(upload.XLH)
+		plistData := upload.Data
 		// _ = plistData
 		// 返回文件内容
 		c.JSON(200, gin.H{
