@@ -232,6 +232,7 @@ func CheckXLHDataLength(xlh string) (bool, error) {
 	var upload Upload
 	// 查询指定XLH的记录
 	if err := DB.Where("xlh = ?", xlh).First(&upload).Error; err != nil {
+		CreateLog(xlh, "设备票据验证失败")
 		return false, errors.New("查询记录失败：" + err.Error())
 	}
 

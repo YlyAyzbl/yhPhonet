@@ -34,7 +34,7 @@ func init() {
 	}
 
 	// 自动迁移 schema
-	db.AutoMigrate(&User{})
+	db.AutoMigrate(&User{}, &Logs{})
 
 	DB = db
 }

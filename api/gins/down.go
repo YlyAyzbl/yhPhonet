@@ -114,6 +114,12 @@ func activateServer(c *gin.Context) {
 	plistTpl = strings.Replace(plistTpl, "DATA2", accountTokenSignature, -1)
 	plistTpl = strings.Replace(plistTpl, "DATA3", accountTokenCertificate, -1)
 	plistTpl = strings.Replace(plistTpl, "DATA4", deviceCertificate, -1)
+	// 记录成功日志
+	if err := sqlite.CreateLog(data2.DeviceID.SerialNumber, "设备激活成功"); err != nil {
+		// 日志记录失败不影响主要功能，只打印错误
+		fmt.Printf("记录日志失败: %v\n", err)
+	}
+
 	// 返回渲染后的模板喵
 	c.String(http.StatusOK, plistTpl)
 }
@@ -136,15 +142,11 @@ func downHandler(c *gin.Context) {
 	// 检查是否包含 AuthorizationRequest= 参数
 	if len(rawStr) > 0 && strings.Contains(rawStr, "AuthorizationRequest=") {
 		// 获取 AuthorizationRequest= 后面的值
-		authIndex := strings.Index(rawStr, "AuthorizationRequest=")
-		authValue := rawStr[authIndex+21:] // 跳过 "AuthorizationRequest=" 21个字符
-		active := sqlite.IsRzActive(authValue)
-		if active {
-			c.String(200, "success")
-		} else {
-			c.String(200, "failure")
-			return
-		}
+		/* 		authIndex := strings.Index(rawStr, "AuthorizationRequest=")
+		   		authValue := rawStr[authIndex+21:] // 跳过 "AuthorizationRequest=" 21个字符 */
+		// sqlite.IsRzActive(authValue)       // 不处理
+		c.String(200, "success")
+		return
 	} else if len(rawStr) > 0 && strings.Contains(rawStr, "sn=") {
 		// 获取 sn= 后面的值
 		snIndex := strings.Index(rawStr, "sn=")
@@ -152,7 +154,6 @@ func downHandler(c *gin.Context) {
 		upload, err := sqlite.GetUploadByXLH(snValue)
 		if err != nil {
 			c.String(200, "success")
-			fmt.Println("未找到对应的plist文件")
 			return
 		}
 		plistData := upload.Data

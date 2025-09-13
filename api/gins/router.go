@@ -18,7 +18,6 @@ func RouterInit(r *gin.Engine) {
 	// 前端展示相关
 	r.GET("/api/get4cards", authMiddleware(), get4cards)
 
-
 	r.POST("/api/upload", authMiddleware(), UploadHandler)
 	// uuid相关
 	r.GET("/api/listDevices", authMiddleware(), listDevices)
@@ -35,5 +34,8 @@ func RouterInit(r *gin.Engine) {
 	// 登录
 	r.POST("/api/login", login)
 	// 数据获取接口
+
+	// 日志接口
+	r.GET("/api/logs", authMiddleware(), GetLogs)
 
 }
